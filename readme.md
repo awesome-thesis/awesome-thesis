@@ -225,6 +225,7 @@ Check out your long running experiments
 - [JabRef](http://www.jabref.org/) - JabRef is an open source bibliography reference manager
 - [Papis](https://github.com/papis/papis) - A Python based command line manager
 - [CiteMe](https://citeme.app) - AI-powered citation generator that searches 11+ academic databases and formats references in 40+ styles (APA, MLA, Chicago, IEEE, etc.)
+- [zoteroplugins.org](https://zoteroplugins.org) - Free catalogue of Zotero plugins, showing the Zotero versions each works with, what its code sends where, and a plain-language grade.
 
 
 #### Searching and indexing code
