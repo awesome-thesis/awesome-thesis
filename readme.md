@@ -225,6 +225,7 @@ Check out your long running experiments
 - [JabRef](http://www.jabref.org/) - JabRef is an open source bibliography reference manager
 - [Papis](https://github.com/papis/papis) - A Python based command line manager
 - [CiteMe](https://citeme.app) - AI-powered citation generator that searches 11+ academic databases and formats references in 40+ styles (APA, MLA, Chicago, IEEE, etc.)
+- [Citation Format Checker](https://citationformatchecker.com) - Online checker for APA 7, MLA 9 and Chicago 17 reference lists; explains each error and suggests the corrected citation (5 free checks, no account needed)
 
 
 #### Searching and indexing code
