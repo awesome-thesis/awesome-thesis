@@ -225,6 +225,7 @@ Check out your long running experiments
 - [JabRef](http://www.jabref.org/) - JabRef is an open source bibliography reference manager
 - [Papis](https://github.com/papis/papis) - A Python based command line manager
 - [CiteMe](https://citeme.app) - AI-powered citation generator that searches 11+ academic databases and formats references in 40+ styles (APA, MLA, Chicago, IEEE, etc.)
+- [Alfred Scholar](https://www.alfredscholar.com/) - Thesis workspace with BibTeX/RIS management, two-way Zotero and Mendeley metadata sync, and LaTeX citation checking against Crossref and arXiv
 
 
 #### Searching and indexing code
