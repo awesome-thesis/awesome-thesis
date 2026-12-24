@@ -225,6 +225,7 @@ Check out your long running experiments
 - [JabRef](http://www.jabref.org/) - JabRef is an open source bibliography reference manager
 - [Papis](https://github.com/papis/papis) - A Python based command line manager
 - [CiteMe](https://citeme.app) - AI-powered citation generator that searches 11+ academic databases and formats references in 40+ styles (APA, MLA, Chicago, IEEE, etc.)
+- [Verify Citations Action](https://github.com/lewis-hue/verify-citations-action) - Open-source (MIT) GitHub Action and Python CLI that verifies .bib and .md DOIs against Crossref and OpenAlex on every pull request to catch broken, hallucinated, or retracted citations
 
 
 #### Searching and indexing code
