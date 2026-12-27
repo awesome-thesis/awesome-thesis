@@ -151,6 +151,7 @@ Running benchmarks is a delicate part of your thesis, these resources will help 
 - [Latex](http://latex.org/index.php) [![Latex][awesome]](https://raw.githubusercontent.com/egeerardyn/awesome-LaTeX)
 - [CS PhD dissertation latex template](https://github.com/phretor/cs-phd-dissertation-latex-template)
 - [Latex Tutorial](https://www.um.edu.mt/__data/assets/pdf_file/0004/171373/LaTeX_Tutorial.pdf)
+- [Booktabs Studio](https://draftledger.store/products/booktabs-studio) - VS Code and Cursor extension that converts CSV, TSV, Markdown and JSON into booktabs LaTeX tables. Free core, with an optional Pro license.
 
 ### Graphics
 Use high resolution scalar images (PNG), or vectorial formats (SVG/PDF) for images included in your thesis.
